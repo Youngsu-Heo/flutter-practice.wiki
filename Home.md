@@ -37,3 +37,21 @@ def flutter_install_ios_plugin_pods(ios_application_path = nil)
   end
 end
 ```
+
+Open Android Studio and edit `build.gradle (app)`:
+```
+android {
+...
+
+    // ffmpeg 기반 라이브러리와 충돌 방지를 위한 설정 (https://pub.dev/packages/flutter_ffmpeg)
+    packagingOptions {
+        pickFirst 'lib/x86/libc++_shared.so'
+        pickFirst 'lib/x86_64/libc++_shared.so'
+        pickFirst 'lib/armeabi-v7a/libc++_shared.so'
+        pickFirst 'lib/arm64-v8a/libc++_shared.so'
+    }
+}
+```
+
+주의사항
+- 향후 자막 관련 기능 추가 시 setFontDirectory, setFontconfigConfigurationPath 호출 필요 (안하면 Android에서 동작 안하고 에러 출력도 안됨)
