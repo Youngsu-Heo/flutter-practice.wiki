@@ -47,7 +47,10 @@ android {
     }
 ...
 
-    // Some flutter_ffmpeg packages include libc++_shared.so native library. If a second library which also includes libc++_shared.so is added as a dependency, gradle fails with More than one file was found with OS independent path 'lib/x86/libc++_shared.so' error message.
+    // Some flutter_ffmpeg packages include libc++_shared.so native library.
+    // If a second library which also includes libc++_shared.so is added as a dependency, 
+    // gradle fails with More than one file was found with OS independent 
+    // path 'lib/x86/libc++_shared.so' error message. To fix, add the following
     packagingOptions {
         pickFirst 'lib/x86/libc++_shared.so'
         pickFirst 'lib/x86_64/libc++_shared.so'
