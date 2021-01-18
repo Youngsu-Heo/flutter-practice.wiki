@@ -1,4 +1,4 @@
-edit Podfile
+edit Podfile and add below code before `target 'Runner' do`
 
 ```
 # "fork" of method flutter_install_ios_plugin_pods (in fluttertools podhelpers.rb) to get lts version of ffmpeg
