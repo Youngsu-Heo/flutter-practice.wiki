@@ -1,4 +1,7 @@
-Reference: https://pub.dev/packages/flutter_ffmpeg
+References
+- https://pub.dev/packages/flutter_ffmpeg
+- https://flutter.dev/docs/cookbook
+- https://flutter.dev/docs/resources/bootstrap-into-dart
 
 edit Podfile and add below code before `target 'Runner' do`
 
