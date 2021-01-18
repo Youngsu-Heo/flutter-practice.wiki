@@ -42,6 +42,10 @@ Open Android Studio and edit `build.gradle (app)`:
 ```
 android {
 ...
+    defaultConfig {
+        minSdkVersion 24   # ffmpeg requires 24 in minimun
+    }
+...
 
     // ffmpeg 기반 라이브러리와 충돌 방지를 위한 설정 (https://pub.dev/packages/flutter_ffmpeg)
     packagingOptions {
